@@ -1,4 +1,4 @@
-# _Little Snipper_ UI overview
+# _Little Snipper_ functional overview
 
 Not all the UI code is up here on GitHub yet, and so the screenshots look a little scratchier than they are on the actual RT5350f device shipped.
 
