@@ -1,7 +1,5 @@
 # Cyborg Unplug _Little Snipper_ code and UI overview
 
-This page will grow, for now just some screenshots
-
 ## Home screen / modes
 
 The home screen is divided into modes, each of which are outlined below
@@ -42,3 +40,10 @@ This feature does away with the need for using services like dropbox in classroo
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share1.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share2.jpg)
+
+### _configure_ - personalise and change settings
+
+A few basic dialogues for configuring the WiFi, changing the email address _Little Snipper_ reports to, and so on
+
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/configure1.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/configure2.jpg)
