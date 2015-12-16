@@ -8,6 +8,20 @@ The home screen is divided into modes, each of which are outlined below
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/home.jpg)
 
+
+### _detect_ - Detect and optionally (EU only) disconnect wireless surveillance devices
+
+Here you can select the devices you'd like detect in your environment.
+
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect1.jpg)
+
+The detection part of _Little Snipper_ operates in modes. There are 3 to choose from. _Territorial_ protects specific networks (home, office), where as _All out_ mode disconnects suspect devices in any network context. _Alert_ mode simply sends you an email when it finds a device you've asked to not have around.
+
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect2.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect3.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect5.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect6.jpg)
+
 ### _encrypt_ - Virtual Private Networking
 
 Load in an OpenVPN file (ends with _.ovpn_), provide authentication as required, and all clients of Little Snipper will be tunneled through 
@@ -22,15 +36,9 @@ Once the VPN is up, _Little Snipper_ checks the route and reports it
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt3.jpg)
 
-### _detect_ - Detect and optionally (EU only) disconnect wireless surveillance devices
+### _share_ - share files wirelessly over the encrypted LAN
 
-Here you can select the devices you'd like detect in your environment.
+This feature does away with the need for using services like dropbox in classroom situations, to merely share files between people. Plug in a USB stick and share the files wirelessly, over the LAN. No application/program install required.
 
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect1.jpg)
-
-The detection part of _Little Snipper_ operates in modes. There are 3 to choose from. _Territorial_ protects specific networks (home, office), where as _All out_ mode disconnects suspect devices in any network context. _Alert_ mode simply sends you an email when it finds a device you've asked to not have around.
-
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect2.jpg)
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect3.jpg)
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect5.jpg)
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect6.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share1.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share2.jpg)
