@@ -17,5 +17,17 @@ Alternatively, choose to use the Cyborg Unplug VPN server, which will route all 
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt1.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt2.jpg)
+
+Once the VPN is up, _Little Snipper_ checks the route and reports it
+
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt3.jpg)
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt4.jpg)
+
+### _detect_ - Detect and optionally (EU only) disconnect wireless surveillance devices
+
+Here you can select the devices you'd like detect in your environment.
+
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect1.jpg)
+
+The detection part of _Little Snipper_ operates in modes. There are 3 to choose from. _Territorial_ protects specific networks (home, office), where as _All out_ mode disconnects suspect devices in any network context. _Alert_ mode simply sends you an email when it finds a device you've asked to not have around.
+
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect2.jpg)
