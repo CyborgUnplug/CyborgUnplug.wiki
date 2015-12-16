@@ -32,4 +32,4 @@ The detection part of _Little Snipper_ operates in modes. There are 3 to choose 
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect2.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect3.jpg)
-![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect4.jpg)
+![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect5.jpg)
