@@ -39,7 +39,7 @@ Once the VPN is up, _Little Snipper_ checks the route and reports it
 ## _share_ 
 ### share files wirelessly over the encrypted LAN
 
-This feature does away with the need for using services like dropbox in classroom situations, to merely share files between people. Plug in a USB stick and share the files wirelessly, over the LAN. No application/program install required.
+This feature does away with the need for using services like _dropbox_ in classroom situations, to share files between people. Not only is it less dumb that sending files around the globe when you're all in the same room, it has a significantly lower carbon footprint. Just plug in a USB stick and share the files wirelessly, over the LAN. No application/program install required.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share1.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share2.jpg)
