@@ -24,8 +24,7 @@ The detection part of _Little Snipper_ operates in modes. There are 3 to choose 
 ## _encrypt_ 
 ### Virtual Private Networking
 
-Load in an OpenVPN file (ends with _.ovpn_), provide authentication as required, and all clients of Little Snipper will be tunneled through 
-that VPN. No need for installing apps on laptops, phones.
+Load in an OpenVPN file (ends with _.ovpn_), provide authentication as required, and all wireless and wired clients of Little Snipper will be tunneled through that VPN. No need for installing any apps on laptops, phones.
 
 Alternatively, choose to use the Cyborg Unplug VPN server, which will route all traffic through Germany and provide OpenVPN 'sheathing' for extra stealth; an SSL tunnel layer on port 443 which hides the VPN traffic from Deep Packet Inspection. This may be useful in hostile or non _net neutral_ environments where VPN traffic is being blocked.
 
