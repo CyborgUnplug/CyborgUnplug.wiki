@@ -4,9 +4,9 @@ Not all the UI code is up here on GitHub yet, and so the screenshots look a litt
 
 ## Home screen / modes
 
-The home screen is divided into modes, each of which are outlined below. The owner of _Little Snipper_ simply connects to it wirelessly, with their phone or laptop and browses to **10.10.10.1**. 
+The home screen is divided into modes, each of which are outlined below. The owner of _Little Snipper_ connects to the wirelessly, with their phone or laptop and browses to **10.10.10.1**. Only WPA2/PSK connections are possible, giving the owner of the device control over who has access to it, and how.
 
-In the following screenshots, an Android smartphone is used.
+To make the following screenshots an Android smartphone was used.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/home.jpg)
 
@@ -14,11 +14,11 @@ In the following screenshots, an Android smartphone is used.
 ## _detect_ 
 ### Detect and optionally disconnect wireless surveillance devices
 
-Here you can select the devices you'd like detect in your environment.
+The detection screens allow you to select the devices you'd like detect in your environment.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect1.jpg)
 
-The detection part of _Little Snipper_ operates in modes. There are 3 to choose from. _Territorial_ protects specific networks (home, office), where as _All out_ mode disconnects suspect devices in any network context. _Alert_ mode simply sends you an email when it finds a device you've asked to not have around.
+The detection part of _Little Snipper_ operates in modes. There are 3 to choose from. _Territorial_ protects specific networks (home, office), where as _All out_ mode disconnects suspect devices in any network context. _Alert_ mode simply sends you an email when it finds a device you've asked to not have around. Due to changes in law in the course of development, firmware shipping on the US version does not have the disconnection feature.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect2.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect3.jpg)
