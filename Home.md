@@ -1,4 +1,4 @@
-# Cyborg Unplug _Little Snipper_ UI overview
+# _Little Snipper_ UI overview
 
 ## Home screen / modes
 
