@@ -36,7 +36,7 @@ Once the VPN is up, _Little Snipper_ checks the route and reports it
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt3.jpg)
 
 ## _share_ 
-### share files wirelessly over the encrypted LAN
+### Share files wirelessly over the encrypted LAN
 
 This feature does away with the need for using services like _dropbox_ in classroom situations, to share files between people. Not only is it less dumb that sending files around the globe when you're all in the same room, it has a significantly lower carbon footprint. Just plug in a USB stick and share the files wirelessly, over the LAN. No application/program install required.
 
@@ -44,7 +44,7 @@ This feature does away with the need for using services like _dropbox_ in classr
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share2.jpg)
 
 ## _configure_ 
-### personalise and change settings
+### Personalise and change settings
 
 A few basic dialogues for configuring the WiFi, changing the email address _Little Snipper_ reports to, and so on
 
