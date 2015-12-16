@@ -2,7 +2,7 @@
 
 ## Home screen / modes
 
-The home screen is divided into modes, each of which are outlined below. The owner of _Little Snipper_ simply connects to it wirelessly, with their phone or laptop and browses to **http://10.10.10.1**. In the following screenshots, an Android smartphone is used.
+The home screen is divided into modes, each of which are outlined below. The owner of _Little Snipper_ simply connects to it wirelessly, with their phone or laptop and browses to **10.10.10.1**. In the following screenshots, an Android smartphone is used.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/home.jpg)
 
