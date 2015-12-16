@@ -8,7 +8,7 @@ The home screen is divided into modes, each of which are outlined below. The own
 
 
 ## _detect_ 
-### Detect and optionally (EU only) disconnect wireless surveillance devices
+### Detect and optionally disconnect wireless surveillance devices
 
 Here you can select the devices you'd like detect in your environment.
 
