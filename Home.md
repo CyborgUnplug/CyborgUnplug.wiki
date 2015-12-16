@@ -47,7 +47,9 @@ Once the VPN is up, _Little Snipper_ checks the route and reports it.
 ## _share_ 
 ### Share files wirelessly over the encrypted LAN
 
-This feature does away with the need for using services like _DropBox_ in classroom situations, making it quick and easy to privately share files between people. Not only is it saner that sending files around the globe when you're all in the same room, it has a significantly lower carbon footprint. More so, it's offline - no Internet connection is required. Just plug in a USB stick and share the files wirelessly, over the LAN. 
+This feature does away with the need for using services like _DropBox_ in classroom situations, making it quick and easy to privately share files between people. 
+
+Not only is it saner that sending files around the globe when you're all in the same room, it has a significantly lower carbon footprint. More so, it's offline - no Internet connection is required. Just plug in a USB stick and share the files wirelessly, over the LAN. 
 
 No application/program install required.
 
