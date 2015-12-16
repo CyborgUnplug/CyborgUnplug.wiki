@@ -2,12 +2,13 @@
 
 ## Home screen / modes
 
-The home screen is divided into modes, each of which are outlined below
+The home screen is divided into modes, each of which are outlined below. The owner of _Little Snipper_ simply connects to it wirelessly, with their phone or laptop and browses to **http://10.10.10.1**. In the following screenshots, an Android smartphone is used.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/home.jpg)
 
 
-### _detect_ - Detect and optionally (EU only) disconnect wireless surveillance devices
+## _detect_ 
+### Detect and optionally (EU only) disconnect wireless surveillance devices
 
 Here you can select the devices you'd like detect in your environment.
 
@@ -20,7 +21,8 @@ The detection part of _Little Snipper_ operates in modes. There are 3 to choose 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect5.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/detect6.jpg)
 
-### _encrypt_ - Virtual Private Networking
+## _encrypt_ 
+### Virtual Private Networking
 
 Load in an OpenVPN file (ends with _.ovpn_), provide authentication as required, and all clients of Little Snipper will be tunneled through 
 that VPN. No need for installing apps on laptops, phones.
@@ -34,14 +36,16 @@ Once the VPN is up, _Little Snipper_ checks the route and reports it
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/encrypt3.jpg)
 
-### _share_ - share files wirelessly over the encrypted LAN
+## _share_ 
+### share files wirelessly over the encrypted LAN
 
 This feature does away with the need for using services like dropbox in classroom situations, to merely share files between people. Plug in a USB stick and share the files wirelessly, over the LAN. No application/program install required.
 
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share1.jpg)
 ![](https://github.com/JulianOliver/CyborgUnplug/blob/master/images/ui/share2.jpg)
 
-### _configure_ - personalise and change settings
+## _configure_ 
+### personalise and change settings
 
 A few basic dialogues for configuring the WiFi, changing the email address _Little Snipper_ reports to, and so on
 
